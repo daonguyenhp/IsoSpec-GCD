@@ -1,0 +1,50 @@
+# Python & Jupyter
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+
+# OS / Google Drive metadata
+desktop.ini
+Thumbs.db
+.DS_Store
+
+# Manuscript drafts, Overleaf mirror, internal notes & Colab notebooks (keep local only)
+paper/
+IsoSpecGCD_Overleaf/
+docs/
+notebooks/
+utils/notebook_env.py
+
+# Redundant internal server wrapper scripts
+scripts/run_server_all.sh
+scripts/run_server_pair.sh
+scripts/train_all_datasets.sh
+scripts/train_single_dataset.sh
+
+# Large experiment outputs, checkpoints, caches & datasets
+exps/
+cache/
+cache_representations/
+filtered_concepts/
+*.pt
+*.pth
+*.ckpt
+*.bin
+*.safetensors
+*.npy
+*.npz
+*.zip
+*.tar
+*.tar.gz
+*.log
+wandb/
+
+# Local env & secrets
+.env
+.venv/
+venv/
+*.key
