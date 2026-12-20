@@ -5,10 +5,10 @@ Official PyTorch implementation of **IsoSpec-GCD: Rank-Safe Dual Gram Spectral S
 ## Overview
 
 IsoSpec-GCD improves two-phase multimodal GCD (`SpectralGCD`) with two core components:
-1. **Phase I — Rank-Safe Dual Gram Selection (`spectral_selection.py`):** Solves the exact $N \times N$ Dual Gram eigensystem when $N < M$ ($\mathcal{O}(N^2)$ memory, $100\%$ exact primal equivalence) and enforces the Simplex ETF rank floor $|\mathcal{C}| \ge B = \min(M, \max(j^*, K))$.
-2. **Phase II — Cayley-Orthogonal Semantic Anchoring (`model.py`):** Embeds a smooth vMF concept mixture ($\gamma = \tau_{\text{KD}} / \tau_{\text{cls}} = 0.10$) via a Stiefel-Cayley projection $Q \in \operatorname{St}(768, 512)$ coupled with a zero-initialized $\tanh(\alpha)$ gate.
+1. **Phase I — Rank-Safe Dual Gram Selection (`spectral_selection.py`):** Solves the exact `N × N` Dual Gram eigensystem when `N < M` (`O(N²)` memory, 100% exact primal equivalence) and enforces the Simplex ETF rank floor `|C| ≥ B = min(M, max(j*, K))`.
+2. **Phase II — Cayley-Orthogonal Semantic Anchoring (`model.py`):** Embeds a smooth vMF concept mixture (`γ = τ_KD / τ_cls = 0.10`) via a Stiefel-Cayley projection `Q ∈ St(768, 512)` coupled with a zero-initialized `tanh(α)` gate.
 
-## Main Results (3-Seed Mean ± Std, Fixed $\gamma = 0.10$)
+## Main Results (3-Seed Mean ± Std, Fixed γ = 0.10)
 
 Evaluated on `TextGCD Tags` (`deleak=none`) across seeds `{0, 1, 2}` on NVIDIA RTX A6000. Full logs are in [`results/`](results/).
 
